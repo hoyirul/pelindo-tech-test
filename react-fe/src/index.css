@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.btn-custom-green {
+  background-color: #10b981;
+  color: white;
+}
+
+.btn-custom-green:hover {
+  background-color: #0e9e6e;
+}
+
+:root {
+  --primary-color: #10b981;
+}
+
+.btn-primary-custom {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: white;
+}
+
+.btn-primary-custom:hover {
+  background-color: #0e9e6e !important;
+  border-color: #0e9e6e !important;
+}
+
